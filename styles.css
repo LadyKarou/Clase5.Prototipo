@@ -1,0 +1,64 @@
+body {
+    background-color: #7762ff;
+    font-family: 'Dongle', sans-serif; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.logo h1 {
+    margin: 0;
+    margin-left: 10px;
+    font-size: 50px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    outline: none;
+}
+
+nav ul li a:focus,
+nav ul li a:active {
+    outline: none;
+    border: none;
+}
+
+button {
+    font-family: "Dongle", sans-serif;
+    font-size: 30px;
+}
+
+.btn1 {
+    background-color: #7762ff;
+    border: none;
+}
+
+.btn2 {
+    background-color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 30px;
+    color: #7762ff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
